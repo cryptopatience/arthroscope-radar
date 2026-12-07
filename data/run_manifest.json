@@ -1,12 +1,12 @@
 {
- "commit": "a9ee0d4",
+ "commit": "7464311",
  "workingTreeDirty": false,
  "cacheVersion": "p6.k2.c7.t4.r5",
- "retrievalDate": "2026-12-06",
- "generatedAt": "2026-12-06T17:58:21.854746+00:00",
+ "retrievalDate": "2026-12-07",
+ "generatedAt": "2026-12-07T22:58:59.890115+00:00",
  "period": {
-  "from": "2025-12-06",
-  "to": "2026-12-06"
+  "from": "2025-12-07",
+  "to": "2026-12-07"
  },
  "journalSet": [
   "joa",
@@ -21,24 +21,24 @@
   "ojsm"
  ],
  "pubmedQueries": {
-  "joa": "\"J Arthroplasty\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "at": "\"Arthroplast Today\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "bjj": "\"Bone Joint J\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "jbjsam": "\"J Bone Joint Surg Am\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "corr": "\"Clin Orthop Relat Res\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "acta": "\"Acta Orthop\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "kssta": "\"Knee Surg Sports Traumatol Arthrosc\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "arthroscopy": "\"Arthroscopy\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "ajsm": "\"Am J Sports Med\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])",
-  "ojsm": "\"Orthop J Sports Med\"[jour] AND (\"2025/12/06\"[Date - Publication] : \"2026/12/06\"[Date - Publication])"
+  "joa": "\"J Arthroplasty\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "at": "\"Arthroplast Today\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "bjj": "\"Bone Joint J\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "jbjsam": "\"J Bone Joint Surg Am\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "corr": "\"Clin Orthop Relat Res\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "acta": "\"Acta Orthop\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "kssta": "\"Knee Surg Sports Traumatol Arthrosc\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "arthroscopy": "\"Arthroscopy\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "ajsm": "\"Am J Sports Med\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])",
+  "ojsm": "\"Orthop J Sports Med\"[jour] AND (\"2025/12/07\"[Date - Publication] : \"2026/12/07\"[Date - Publication])"
  },
  "priorArtQueries": {
   "전방십자인대·반월상::cross_로봇·내비게이션": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"anterior cruciate\"[tiab] OR \"acl\"[tiab] OR \"aclr\"[tiab] OR \"menisc*\"[tiab] OR \"root repair\"[tiab]) AND (\"robotic\"[tiab] OR \"robot-assisted\"[tiab] OR \"navigation\"[tiab] OR \"computer-assisted\"[tiab] OR \"augmented reality\"[tiab] OR \"patient-specific instrumentation\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
   "정렬·생체역학::cross_형평성": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"alignment\"[tiab] OR \"kinematic*\"[tiab] OR \"biomechanic*\"[tiab] OR \"balance\"[tiab] OR \"gait\"[tiab] OR \"range of motion\"[tiab] OR \"component position\"[tiab]) AND (\"disparit*\"[tiab] OR \"inequit*\"[tiab] OR \"race\"[tiab] OR \"racial\"[tiab] OR \"ethnic*\"[tiab] OR \"social determinant\"[tiab] OR \"socioeconomic\"[tiab] OR \"insurance\"[tiab] OR \"medicaid\"[tiab] OR \"uninsured\"[tiab] OR \"income\"[tiab] OR \"deprivation\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
+  "전방십자인대·반월상::cross_감염": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"anterior cruciate\"[tiab] OR \"acl\"[tiab] OR \"aclr\"[tiab] OR \"menisc*\"[tiab] OR \"root repair\"[tiab]) AND (\"infection\"[tiab] OR \"periprosthetic joint infection\"[tiab] OR \"pji\"[tiab] OR \"antibiotic\"[tiab] OR \"septic\"[tiab] OR \"microbiology\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
   "정렬·생체역학::cross_비용·보건정책": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"alignment\"[tiab] OR \"kinematic*\"[tiab] OR \"biomechanic*\"[tiab] OR \"balance\"[tiab] OR \"gait\"[tiab] OR \"range of motion\"[tiab] OR \"component position\"[tiab]) AND (\"cost\"[tiab] OR \"economic\"[tiab] OR \"value-based\"[tiab] OR \"value based\"[tiab] OR \"high-value care\"[tiab] OR \"low-value care\"[tiab] OR \"cost-effective*\"[tiab] OR \"bundled payment\"[tiab] OR \"health care utilization\"[tiab] OR \"resource utilization\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
-  "스포츠 복귀::cross_로봇·내비게이션": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"return to sport\"[tiab] OR \"return to play\"[tiab] OR \"athlete\"[tiab] OR \"sports participation\"[tiab] OR \"athletic performance\"[tiab] OR \"sports performance\"[tiab] OR \"return to performance\"[tiab] OR \"level of performance\"[tiab] OR \"performance level\"[tiab]) AND (\"robotic\"[tiab] OR \"robot-assisted\"[tiab] OR \"navigation\"[tiab] OR \"computer-assisted\"[tiab] OR \"augmented reality\"[tiab] OR \"patient-specific instrumentation\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
   "감염::prom_measurement": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"infection\"[tiab] OR \"periprosthetic joint infection\"[tiab] OR \"pji\"[tiab] OR \"antibiotic\"[tiab] OR \"septic\"[tiab] OR \"microbiology\"[tiab]) AND (\"patient-reported\"[tiab] OR \"patient reported\"[tiab] OR \"prom\"[tiab] OR \"proms\"[tiab] OR \"promis\"[tiab] OR \"koos\"[tiab] OR \"koos-jr\"[tiab] OR \"womac\"[tiab] OR \"oxford knee\"[tiab] OR \"oks\"[tiab] OR \"forgotten joint\"[tiab] OR \"fjs\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
-  "감염::prospective_design": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"infection\"[tiab] OR \"periprosthetic joint infection\"[tiab] OR \"pji\"[tiab] OR \"antibiotic\"[tiab] OR \"septic\"[tiab] OR \"microbiology\"[tiab]) AND (\"prospective\"[tiab] OR \"randomized controlled trial\"[tiab] OR \"randomised controlled trial\"[tiab] OR \"randomized\"[tiab] OR \"prospectively enrolled\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
+  "정렬·생체역학::prom_interpretation": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"alignment\"[tiab] OR \"kinematic*\"[tiab] OR \"biomechanic*\"[tiab] OR \"balance\"[tiab] OR \"gait\"[tiab] OR \"range of motion\"[tiab] OR \"component position\"[tiab]) AND (\"minimal clinically important\"[tiab] OR \"minimally clinically important\"[tiab] OR \"mcid\"[tiab] OR \"minimal important change\"[tiab] OR \"minimally important difference\"[tiab] OR \"mic\"[tiab] OR \"mid\"[tiab] OR \"substantial clinical benefit\"[tiab] OR \"scb\"[tiab] OR \"patient acceptable symptom\"[tiab] OR \"pass\"[tiab] OR \"responder analysis\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
   "PROM·기대치::subgroup_젊은 환자": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"patient-reported\"[tiab] OR \"patient reported\"[tiab] OR \"prom\"[tiab] OR \"proms\"[tiab] OR \"promis\"[tiab] OR \"koos\"[tiab] OR \"koos-jr\"[tiab] OR \"womac\"[tiab] OR \"oxford knee\"[tiab] OR \"oks\"[tiab] OR \"forgotten joint\"[tiab] OR \"fjs\"[tiab]) AND (\"young patient*\"[tiab] OR \"younger patient*\"[tiab] OR \"adolescent\"[tiab] OR \"juvenile\"[tiab] OR \"skeletally immature\"[tiab] OR \"under 50 years\"[tiab] OR \"under 55 years\"[tiab] OR \"age 50 or younger\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])"
  },
  "corpusPmids": [
@@ -1992,24 +1992,30 @@
   "43140831",
   "43140881",
   "43143624",
-  "43143692"
+  "43143692",
+  "43147083",
+  "43147088",
+  "43147092",
+  "43147113",
+  "43147119",
+  "43147120"
  ],
- "corpusPmidsHash": "sha256:f4e9d73d871f3b07b028e61cf4b6bad21fc9d15efd0aaa4eb96a272fe43d6a66",
- "corpusContentHash": "sha256:a3d65038606ca9a429a404f0ae03134cf66d2518f19c821e9cc396c5f1e79eff",
+ "corpusPmidsHash": "sha256:ff4eb729908268e1aed86c6fcdc28014a46977c404a5a4e669fad1f45b575a16",
+ "corpusContentHash": "sha256:2dd4f41f372dc2b06c02695f0cdb2fcf7029b5e321e2bf2b59727645cf5b61a6",
  "llmJudgmentHash": "sha256:0e4674dc446d1b376a2716dfc635a2d0f0b27b979bf1f941e1184728697f06ea",
  "judgmentScopes": {
   "arthroplasty": 6,
   "arthroscopy": 6
  },
- "priorArtResultHash": "sha256:53305b055ed2400ce4ad4770f63ebbb97afbe43a45a8c2a2f3855c0a3c036a2e",
+ "priorArtResultHash": "sha256:2e98afb67ee47ffc2fbd19360c67c49702ae84780159200f3519c4ce126b8de6",
  "rawCorpusSnapshot": {
-  "assetName": "corpus-20261206-d9e81cee.json.gz",
-  "releaseTag": "corpus-20261206",
-  "path": "data/corpus/corpus-20261206-d9e81cee.json.gz",
-  "sha256": "sha256:d9e81cee188d13fd8d41d2e9a9957b703f4741f724f40cdf61701dc5b997c329",
-  "sizeBytes": 350989,
-  "rawBytes": 1347888,
-  "records": 1951,
+  "assetName": "corpus-20261207-2e738696.json.gz",
+  "releaseTag": "corpus-20261207",
+  "path": "data/corpus/corpus-20261207-2e738696.json.gz",
+  "sha256": "sha256:2e7386966f8873fc6d5e1f2f4215063e54dd71519b9f13243e47acf491074e2d",
+  "sizeBytes": 351991,
+  "rawBytes": 1352111,
+  "records": 1957,
   "uploaded": false,
   "note": "저장소에 커밋하지 않습니다. 백테스트·논문화를 위해 Release 자산으로 올리고 uploaded를 true로 바꾸세요."
  },
@@ -2076,7 +2082,7 @@
  "geminiRan": false,
  "rawJudgmentsSaved": true,
  "counts": {
-  "articles": 1951,
+  "articles": 1957,
   "candidates": 6,
   "judgments": 12,
   "priorArt": 7,
