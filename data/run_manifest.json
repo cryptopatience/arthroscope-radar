@@ -1,9 +1,9 @@
 {
- "commit": "555c1aa",
+ "commit": "d2e0d1a",
  "workingTreeDirty": false,
  "cacheVersion": "p6.k2.c7.t4.r5",
  "retrievalDate": "2026-12-16",
- "generatedAt": "2026-12-16T04:24:06.462343+00:00",
+ "generatedAt": "2026-12-16T19:30:35.599972+00:00",
  "period": {
   "from": "2025-12-16",
   "to": "2026-12-16"
@@ -2032,10 +2032,12 @@
   "43186898",
   "43186901",
   "43189626",
-  "43191217"
+  "43191217",
+  "43192743",
+  "43192745"
  ],
- "corpusPmidsHash": "sha256:8f15c6d54f58123b45568e3df2d7198868a9fbe49367fae7c1fa0368ed64e76a",
- "corpusContentHash": "sha256:34b3ec66247a5ea96d8b25fcad06b22050705c06224793760d65f040b79af150",
+ "corpusPmidsHash": "sha256:a578e1f010bc3b7119db13b3af6078c84e2b4a56f7b3983f2c02fa1a9d86e81b",
+ "corpusContentHash": "sha256:a951719c550562de0c6649faf59b8cb51b987bd4718601f56a3821e959982bf9",
  "llmJudgmentHash": "sha256:7ce235c4c922b78c48a5991c9378afae885a4ddbde6a85d02d2c794e1558269a",
  "judgmentScopes": {
   "arthroplasty": 6,
@@ -2043,13 +2045,13 @@
  },
  "priorArtResultHash": "sha256:8d08d2d631f11e47d93325da3dcf69ec4b80e6d61bc59657b5e025c86f261493",
  "rawCorpusSnapshot": {
-  "assetName": "corpus-20261216-ce256753.json.gz",
+  "assetName": "corpus-20261216-f441cccf.json.gz",
   "releaseTag": "corpus-20261216",
-  "path": "data/corpus/corpus-20261216-ce256753.json.gz",
-  "sha256": "sha256:ce2567539908148a19584d9460464735e34007e7c21e24441aa0d55d0d51933b",
-  "sizeBytes": 357779,
-  "rawBytes": 1373332,
-  "records": 1988,
+  "path": "data/corpus/corpus-20261216-f441cccf.json.gz",
+  "sha256": "sha256:f441cccfb1cfb79a881019e2baf51dd713b665b7c2e414126b963ddcfa850565",
+  "sizeBytes": 358147,
+  "rawBytes": 1374683,
+  "records": 1990,
   "uploaded": false,
   "note": "저장소에 커밋하지 않습니다. 백테스트·논문화를 위해 Release 자산으로 올리고 uploaded를 true로 바꾸세요."
  },
@@ -2116,7 +2118,7 @@
  "geminiRan": false,
  "rawJudgmentsSaved": true,
  "counts": {
-  "articles": 1988,
+  "articles": 1990,
   "candidates": 6,
   "judgments": 12,
   "priorArt": 10,
