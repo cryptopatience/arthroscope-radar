@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-16T04:24:06.479202+00:00",
+  "date": "2026-12-16",
+  "ok": true,
+  "seconds": 70,
+  "collected": 5409,
+  "analyzed": 1988,
+  "withAbstract": 4423,
+  "totalAvailable": 5409,
+  "capped": false,
+  "journals": 10,
+  "ideas": 6,
+  "sizeMB": 2.06,
+  "ai": {
+   "ran": false,
+   "reason": "마지막 AI 갱신 5일 전 — 지난 결과 재사용",
+   "model": "gemini-3.1-pro-preview",
+   "judged": 12,
+   "suggested": 2,
+   "trends": 2,
+   "priorArt": 10,
+   "final": 2,
+   "failed": 0
+  },
+  "error": null
+ },
+ {
   "at": "2026-12-15T06:46:30.705878+00:00",
   "date": "2026-12-15",
   "ok": true,
@@ -2303,32 +2329,6 @@
   "ai": {
    "ran": false,
    "reason": "마지막 AI 갱신 5일 전 — 지난 결과 재사용",
-   "model": "gemini-3.1-pro-preview",
-   "judged": 12,
-   "suggested": 2,
-   "trends": 2,
-   "priorArt": 7,
-   "final": 2,
-   "failed": 1
-  },
-  "error": null
- },
- {
-  "at": "2026-09-15T14:22:29.446600+00:00",
-  "date": "2026-09-15",
-  "ok": true,
-  "seconds": 89,
-  "collected": 5518,
-  "analyzed": 1987,
-  "withAbstract": 4411,
-  "totalAvailable": 5518,
-  "capped": false,
-  "journals": 10,
-  "ideas": 6,
-  "sizeMB": 2.04,
-  "ai": {
-   "ran": false,
-   "reason": "마지막 AI 갱신 4일 전 — 지난 결과 재사용",
    "model": "gemini-3.1-pro-preview",
    "judged": 12,
    "suggested": 2,
