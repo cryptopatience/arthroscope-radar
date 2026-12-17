@@ -1,12 +1,12 @@
 {
- "commit": "d2e0d1a",
+ "commit": "1b3a988",
  "workingTreeDirty": false,
  "cacheVersion": "p6.k2.c7.t4.r5",
- "retrievalDate": "2026-12-16",
- "generatedAt": "2026-12-16T19:30:35.599972+00:00",
+ "retrievalDate": "2026-12-17",
+ "generatedAt": "2026-12-17T15:52:33.975040+00:00",
  "period": {
-  "from": "2025-12-16",
-  "to": "2026-12-16"
+  "from": "2025-12-17",
+  "to": "2026-12-17"
  },
  "journalSet": [
   "joa",
@@ -21,16 +21,16 @@
   "ojsm"
  ],
  "pubmedQueries": {
-  "joa": "\"J Arthroplasty\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "at": "\"Arthroplast Today\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "bjj": "\"Bone Joint J\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "jbjsam": "\"J Bone Joint Surg Am\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "corr": "\"Clin Orthop Relat Res\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "acta": "\"Acta Orthop\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "kssta": "\"Knee Surg Sports Traumatol Arthrosc\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "arthroscopy": "\"Arthroscopy\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "ajsm": "\"Am J Sports Med\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])",
-  "ojsm": "\"Orthop J Sports Med\"[jour] AND (\"2025/12/16\"[Date - Publication] : \"2026/12/16\"[Date - Publication])"
+  "joa": "\"J Arthroplasty\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "at": "\"Arthroplast Today\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "bjj": "\"Bone Joint J\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "jbjsam": "\"J Bone Joint Surg Am\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "corr": "\"Clin Orthop Relat Res\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "acta": "\"Acta Orthop\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "kssta": "\"Knee Surg Sports Traumatol Arthrosc\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "arthroscopy": "\"Arthroscopy\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "ajsm": "\"Am J Sports Med\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])",
+  "ojsm": "\"Orthop J Sports Med\"[jour] AND (\"2025/12/17\"[Date - Publication] : \"2026/12/17\"[Date - Publication])"
  },
  "priorArtQueries": {
   "전방십자인대·반월상::cross_로봇·내비게이션": "(\"knee\"[tiab] OR \"knees\"[tiab]) AND (\"anterior cruciate\"[tiab] OR \"acl\"[tiab] OR \"aclr\"[tiab] OR \"menisc*\"[tiab] OR \"root repair\"[tiab]) AND (\"robotic\"[tiab] OR \"robot-assisted\"[tiab] OR \"navigation\"[tiab] OR \"computer-assisted\"[tiab] OR \"augmented reality\"[tiab] OR \"patient-specific instrumentation\"[tiab]) AND (\"2016\"[dp] : \"2026\"[dp])",
@@ -414,7 +414,6 @@
   "41405155",
   "41407055",
   "41410384",
-  "41415220",
   "41417880",
   "41417917",
   "41419030",
@@ -2034,10 +2033,12 @@
   "43189626",
   "43191217",
   "43192743",
-  "43192745"
+  "43192745",
+  "43198887",
+  "43198889"
  ],
- "corpusPmidsHash": "sha256:a578e1f010bc3b7119db13b3af6078c84e2b4a56f7b3983f2c02fa1a9d86e81b",
- "corpusContentHash": "sha256:a951719c550562de0c6649faf59b8cb51b987bd4718601f56a3821e959982bf9",
+ "corpusPmidsHash": "sha256:edab3ba0384799beaa93b18444219b3d025c793a7252d71938a4f24db897c4af",
+ "corpusContentHash": "sha256:f40e2cce9abf7ed753b16d158b34b8d4bcad99898a36ae9f553b019389c501ce",
  "llmJudgmentHash": "sha256:7ce235c4c922b78c48a5991c9378afae885a4ddbde6a85d02d2c794e1558269a",
  "judgmentScopes": {
   "arthroplasty": 6,
@@ -2045,13 +2046,13 @@
  },
  "priorArtResultHash": "sha256:8d08d2d631f11e47d93325da3dcf69ec4b80e6d61bc59657b5e025c86f261493",
  "rawCorpusSnapshot": {
-  "assetName": "corpus-20261216-f441cccf.json.gz",
-  "releaseTag": "corpus-20261216",
-  "path": "data/corpus/corpus-20261216-f441cccf.json.gz",
-  "sha256": "sha256:f441cccfb1cfb79a881019e2baf51dd713b665b7c2e414126b963ddcfa850565",
-  "sizeBytes": 358147,
-  "rawBytes": 1374683,
-  "records": 1990,
+  "assetName": "corpus-20261217-f6e63aa9.json.gz",
+  "releaseTag": "corpus-20261217",
+  "path": "data/corpus/corpus-20261217-f6e63aa9.json.gz",
+  "sha256": "sha256:f6e63aa9c9bbd1980d960ea62c3d00bf7ef62823596a5fcae693927d0bf98a65",
+  "sizeBytes": 358294,
+  "rawBytes": 1375258,
+  "records": 1991,
   "uploaded": false,
   "note": "저장소에 커밋하지 않습니다. 백테스트·논문화를 위해 Release 자산으로 올리고 uploaded를 true로 바꾸세요."
  },
@@ -2118,7 +2119,7 @@
  "geminiRan": false,
  "rawJudgmentsSaved": true,
  "counts": {
-  "articles": 1990,
+  "articles": 1991,
   "candidates": 6,
   "judgments": 12,
   "priorArt": 10,
